@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Frog: Designer Summary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&family=Young+Serif&family=Zeyada&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#6a9fe0;--cream:#f1eee0;--paper:#fffdf5;--leaf:#6f996b;--deep:#3f5a3a;--lime:#9ccc3c;--frog:#b7d15b;--sand:#e3d7c1;--orange:#f08a3c;--sun:#f0d34a;--ink:#26361f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:17px;overflow-x:hidden;
+background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%221100%22 viewBox=%220 0 1000 1100%22%3E%3Cg fill=%22%23fff%22 fill-opacity=%220.92%22%3E%3Ccircle cx=%22170%22 cy=%22150%22 r=%2244%22/%3E%3Ccircle cx=%22120%22 cy=%22165%22 r=%2233%22/%3E%3Ccircle cx=%22216%22 cy=%22163%22 r=%2235%22/%3E%3Ccircle cx=%2280%22 cy=%22179%22 r=%2222%22/%3E%3Ccircle cx=%22258%22 cy=%22179%22 r=%2224%22/%3E%3Ccircle cx=%22190%22 cy=%22126%22 r=%2231%22/%3E%3Crect x=%2260%22 y=%22168%22 width=%22220%22 height=%2233%22 rx=%2216%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22 fill-opacity=%220.85%22%3E%3Ccircle cx=%22760%22 cy=%22330%22 r=%2232%22/%3E%3Ccircle cx=%22724%22 cy=%22341%22 r=%2224%22/%3E%3Ccircle cx=%22794%22 cy=%22340%22 r=%2226%22/%3E%3Ccircle cx=%22694%22 cy=%22351%22 r=%2216%22/%3E%3Ccircle cx=%22824%22 cy=%22351%22 r=%2218%22/%3E%3Ccircle cx=%22774%22 cy=%22312%22 r=%2222%22/%3E%3Crect x=%22680%22 y=%22343%22 width=%22160%22 height=%2224%22 rx=%2212%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22 fill-opacity=%220.9%22%3E%3Ccircle cx=%22300%22 cy=%22620%22 r=%2252%22/%3E%3Ccircle cx=%22242%22 cy=%22638%22 r=%2239%22/%3E%3Ccircle cx=%22355%22 cy=%22636%22 r=%2242%22/%3E%3Ccircle cx=%22193%22 cy=%22654%22 r=%2226%22/%3E%3Ccircle cx=%22404%22 cy=%22654%22 r=%2229%22/%3E%3Ccircle cx=%22323%22 cy=%22591%22 r=%2236%22/%3E%3Crect x=%22170%22 y=%22641%22 width=%22260%22 height=%2239%22 rx=%2220%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22 fill-opacity=%220.9%22%3E%3Ccircle cx=%22840%22 cy=%22820%22 r=%2240%22/%3E%3Ccircle cx=%22795%22 cy=%22834%22 r=%2230%22/%3E%3Ccircle cx=%22882%22 cy=%22832%22 r=%2232%22/%3E%3Ccircle cx=%22758%22 cy=%22846%22 r=%2220%22/%3E%3Ccircle cx=%22920%22 cy=%22846%22 r=%2222%22/%3E%3Ccircle cx=%22858%22 cy=%22798%22 r=%2228%22/%3E%3Crect x=%22740%22 y=%22836%22 width=%22200%22 height=%2230%22 rx=%2215%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22 fill-opacity=%220.8%22%3E%3Ccircle cx=%22120%22 cy=%221000%22 r=%2228%22/%3E%3Ccircle cx=%2288%22 cy=%221010%22 r=%2221%22/%3E%3Ccircle cx=%22149%22 cy=%221008%22 r=%2222%22/%3E%3Ccircle cx=%2263%22 cy=%221018%22 r=%2214%22/%3E%3Ccircle cx=%22176%22 cy=%221018%22 r=%2215%22/%3E%3Ccircle cx=%22133%22 cy=%22985%22 r=%2220%22/%3E%3Crect x=%2250%22 y=%221011%22 width=%22140%22 height=%2221%22 rx=%2210%22/%3E%3C/g%3E%3C/svg%3E") 0 520px / 1000px 1100px repeat-y,linear-gradient(180deg,#4f8fdc 0,#4f8fdc 700px,#86bdf0 60%,#a9d6f6 100%);background-attachment:scroll}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+/* hero */
+.hero{position:relative;z-index:1;background:#4f8fdc;padding:56px 0 30px;color:#fff;text-align:left}
+.hero .kicker{font-weight:700;letter-spacing:.2em;font-size:13px;text-transform:uppercase;opacity:.95}
+.hero h1{font-size:clamp(40px,8vw,84px);margin:10px 0 6px;text-shadow:none}
+.hero .jp{font-size:20px;opacity:.9;margin-bottom:22px}
+.hero-row{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero img.logo{width:120px;height:120px;border-radius:50%;background:var(--cream);padding:8px}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:12px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(1px)}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.meta div{background:rgba(255,253,245,.94);color:var(--ink);border-radius:18px;padding:14px 16px;box-shadow:0 5px 0 rgba(63,90,58,.15)}
+.meta b{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin-bottom:4px}
+.meta span{font-size:15px;line-height:1.4;display:block}
+/* sheets */
+.sheet{background:var(--paper);border-radius:30px;padding:40px 40px 44px;margin:26px 0;box-shadow:0 8px 0 rgba(63,90,58,.18)}
+.sheet h2{font-size:clamp(28px,4.4vw,40px);color:var(--deep);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.num{flex:none;display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--frog);color:var(--deep);font-size:20px;border:3px solid var(--deep)}
+.lead{font-size:19px}
+.label{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin:26px 0 8px}
+.short p{font-size:19px;margin:0 0 14px}
+.short p:last-child{margin:0}
+.toc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;margin:0;padding:0}
+.toc a{display:block;text-decoration:none;background:var(--cream);border:2px solid var(--sand);border-radius:14px;padding:12px 14px;font-weight:700;font-size:14px;letter-spacing:.06em}
+.toc a:hover{background:var(--frog);border-color:var(--deep)}
+.toc small{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:22px;color:var(--leaf)}
+.callout{background:var(--frog);border:3px solid var(--deep);border-radius:20px;padding:20px 24px;margin:24px 0 0}
+.callout b.t{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);margin-bottom:6px}
+.callout p{margin:0;font-family:"Young Serif",serif;font-size:21px;line-height:1.35;color:var(--deep)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.fact{background:var(--cream);border-radius:18px;padding:16px 18px;font-size:15px}
+.fact b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:22px;color:var(--leaf);margin-bottom:4px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--cream);border-radius:18px;padding:18px 20px}
+.card h3{font-size:19px;color:var(--deep);margin-bottom:6px}
+.card p{margin:0;font-size:15.5px}
+/* timeline */
+.tl{position:relative;margin:10px 0 0;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;border-left:3px dotted var(--leaf)}
+.step{position:relative;margin:0 0 22px}
+.step::before{content:"";position:absolute;left:-31px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--orange);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--orange)}
+.date{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);border:2px dotted var(--orange);padding:2px 10px;border-radius:6px;transform:rotate(-2deg)}
+.step h3{font-size:22px;color:var(--deep);margin:6px 0 4px}
+.step p{margin:0;font-size:16px}
+/* gallery */
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.shots figure{margin:0}
+.shots img,.fig img{width:100%;display:block;border-radius:14px;border:3px solid var(--deep);background:#fff}
+.shots figcaption,.fig figcaption{font-size:13.5px;color:#55674d;margin-top:6px}
+.phones{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.phones figure{margin:0;width:min(230px,44%)}
+.phones img{width:100%;border-radius:26px;border:4px solid var(--deep)}
+.phones figcaption{font-size:13.5px;color:#55674d;margin-top:6px;text-align:center}
+.fig{margin:22px 0 0}
+.pcs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.pcs figure{margin:0}.pcs img{width:100%;display:block;border-radius:6px;box-shadow:4px 6px 0 rgba(0,0,0,.2)}
+.pcs figcaption{font-size:13.5px;color:#55674d;margin-top:10px}
+/* feedback */
+.fb{border:2px solid var(--sand);border-radius:22px;margin:0 0 18px;overflow:hidden}
+.fb header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--cream);padding:12px 20px;border-bottom:2px solid var(--sand)}
+.fb header b{font-family:"Young Serif",serif;font-weight:400;font-size:20px;color:var(--deep)}
+.fb header span{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf);align-self:center}
+.row{display:grid;grid-template-columns:1fr 1.4fr;gap:0;border-top:1px solid var(--sand)}
+.row:first-of-type{border-top:0}
+.row div{padding:12px 20px;font-size:15.5px}
+.row div:first-child{background:#fbf8ec;font-weight:500}
+.row .colh{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);font-weight:700}
+.todo{background:#fff6c9;border:2px dashed var(--orange);border-radius:12px;padding:12px 16px;margin:12px 20px 14px;font-size:15px}
+/* design system */
+.sw{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin:8px 0 6px}
+.sw div{text-align:center;font-size:12.5px}
+.sw i{display:block;aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--sand);margin-bottom:6px}
+.type{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.type .card .big{font-size:38px;line-height:1.05;margin-bottom:8px;color:var(--deep)}
+.rules{counter-reset:r;list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+.rules li{counter-increment:r;display:flex;gap:14px;align-items:flex-start;background:var(--cream);border-radius:14px;padding:12px 16px;font-size:16px}
+.rules li::before{content:counter(r);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;font-size:14px}
+/* challenges */
+.ch h3{font-size:20px;color:var(--deep);margin-bottom:10px}
+.ch ul,.plain{margin:0;padding-left:20px}
+.ch li,.plain li{margin:0 0 12px;font-size:16px}
+.ch li b,.plain li b{color:var(--deep)}
+/* AI */
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+th{text-align:left;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);padding:10px 12px;border-bottom:3px solid var(--sand)}
+td{padding:11px 12px;border-bottom:1px solid var(--sand);vertical-align:top}
+td:first-child{font-weight:700;color:var(--deep);white-space:nowrap}
+.quote{border-left:6px solid var(--frog);padding:4px 0 4px 20px;margin:20px 0;font-size:19px}
+.hand{font-family:Zeyada,cursive;font-size:30px;line-height:1.1;color:#161616}
+/* footer */
+.land{margin-top:50px}
+.land .bush{display:block;height:240px;background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221000%22 height=%22240%22 viewBox=%220 0 1000 240%22%3E%3Cg transform=%22translate(0,50)%22%3E%3Cpath d=%22M0,100 C250,60 250,60 500,100 C750,140 750,140 1000,100 L1000,240 L0,240Z%22 fill=%22%23a9d37a%22/%3E%3Cpath d=%22M0,100 C250,60 250,60 500,100 C750,140 750,140 1000,100%22 fill=%22none%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M103,91.06799999999998 L106,51.067999999999984 L114,51.067999999999984 L117,91.06799999999998 Z%22 fill=%22%23c9a46f%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%22110%22 cy=%2232%22 r=%2226%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%2289%22 cy=%2255%22 r=%2226%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22131%22 cy=%2255%22 r=%2226%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22110%22 cy=%2232%22 r=%2226%22 fill=%22%237fbf5f%22/%3E%3Ccircle cx=%2289%22 cy=%2255%22 r=%2226%22 fill=%22%237fbf5f%22/%3E%3Ccircle cx=%22131%22 cy=%2255%22 r=%2226%22 fill=%22%237fbf5f%22/%3E%3Cpath d=%22M101,38 q9,-6 18,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M323,82.79999999999998 L326,30.799999999999983 L334,30.799999999999983 L337,82.79999999999998 Z%22 fill=%22%23c9a46f%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%22330%22 cy=%227%22 r=%2232%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22304%22 cy=%2236%22 r=%2232%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22356%22 cy=%2236%22 r=%2232%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22330%22 cy=%227%22 r=%2232%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22304%22 cy=%2236%22 r=%2232%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22356%22 cy=%2236%22 r=%2232%22 fill=%22%239ccc3c%22/%3E%3Cpath d=%22M319,15 q11,-8 22,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M553,117.82800000000003 L556,81.82800000000003 L564,81.82800000000003 L567,117.82800000000003 Z%22 fill=%22%23c9a46f%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%22560%22 cy=%2264%22 r=%2224%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22541%22 cy=%2285%22 r=%2224%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22579%22 cy=%2285%22 r=%2224%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22560%22 cy=%2264%22 r=%2224%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22541%22 cy=%2285%22 r=%2224%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22579%22 cy=%2285%22 r=%2224%22 fill=%22%236fae8a%22/%3E%3Cpath d=%22M552,70 q8,-6 17,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M763,137.70000000000002 L766,79.70000000000002 L774,79.70000000000002 L777,137.70000000000002 Z%22 fill=%22%23c9a46f%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%22770%22 cy=%2254%22 r=%2234%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22743%22 cy=%2285%22 r=%2234%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22797%22 cy=%2285%22 r=%2234%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22770%22 cy=%2254%22 r=%2234%22 fill=%22%237fbf5f%22/%3E%3Ccircle cx=%22743%22 cy=%2285%22 r=%2234%22 fill=%22%237fbf5f%22/%3E%3Ccircle cx=%22797%22 cy=%2285%22 r=%2234%22 fill=%22%237fbf5f%22/%3E%3Cpath d=%22M758,63 q12,-8 24,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M923,118.8 L926,84.8 L934,84.8 L937,118.8 Z%22 fill=%22%23c9a46f%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%22930%22 cy=%2268%22 r=%2222%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22912%22 cy=%2288%22 r=%2222%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22948%22 cy=%2288%22 r=%2222%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22930%22 cy=%2268%22 r=%2222%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22912%22 cy=%2288%22 r=%2222%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22948%22 cy=%2288%22 r=%2222%22 fill=%22%239ccc3c%22/%3E%3Cpath d=%22M922,74 q8,-6 15,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0,142 C250,114 250,114 500,142 C750,170 750,170 1000,142 L1000,240 L0,240Z%22 fill=%22%238cc46a%22/%3E%3Cpath d=%22M0,142 C250,114 250,114 500,142 C750,170 750,170 1000,142%22 fill=%22none%22 stroke=%22%236e7a63%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2270%22 cy=%22125%22 r=%2218%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%2256%22 cy=%22141%22 r=%2218%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%2284%22 cy=%22141%22 r=%2218%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%2270%22 cy=%22125%22 r=%2218%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%2256%22 cy=%22141%22 r=%2218%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%2284%22 cy=%22141%22 r=%2218%22 fill=%22%236fae8a%22/%3E%3Cpath d=%22M64,129 q6,-4 13,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2261%22 cy=%22142%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%2281%22 cy=%22138%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22230%22 cy=%22114%22 r=%2215%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22218%22 cy=%22127%22 r=%2215%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22242%22 cy=%22127%22 r=%2215%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22230%22 cy=%22114%22 r=%2215%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22218%22 cy=%22127%22 r=%2215%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22242%22 cy=%22127%22 r=%2215%22 fill=%22%239ccc3c%22/%3E%3Cpath d=%22M225,118 q5,-4 10,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%22222%22 cy=%22128%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22239%22 cy=%22125%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22450%22 cy=%22126%22 r=%2220%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22434%22 cy=%22144%22 r=%2220%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22466%22 cy=%22144%22 r=%2220%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22450%22 cy=%22126%22 r=%2220%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22434%22 cy=%22144%22 r=%2220%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22466%22 cy=%22144%22 r=%2220%22 fill=%22%236fae8a%22/%3E%3Cpath d=%22M443,131 q7,-5 14,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%22440%22 cy=%22145%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22462%22 cy=%22141%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22660%22 cy=%22151%22 r=%2216%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22647%22 cy=%22165%22 r=%2216%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22673%22 cy=%22165%22 r=%2216%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22660%22 cy=%22151%22 r=%2216%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22647%22 cy=%22165%22 r=%2216%22 fill=%22%239ccc3c%22/%3E%3Ccircle cx=%22673%22 cy=%22165%22 r=%2216%22 fill=%22%239ccc3c%22/%3E%3Cpath d=%22M654,155 q6,-4 11,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%22652%22 cy=%22166%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22670%22 cy=%22163%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22850%22 cy=%22148%22 r=%2219%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22835%22 cy=%22165%22 r=%2219%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22865%22 cy=%22165%22 r=%2219%22 fill=%22%236e7a63%22 stroke=%22%236e7a63%22 stroke-width=%227%22/%3E%3Ccircle cx=%22850%22 cy=%22148%22 r=%2219%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22835%22 cy=%22165%22 r=%2219%22 fill=%22%236fae8a%22/%3E%3Ccircle cx=%22865%22 cy=%22165%22 r=%2219%22 fill=%22%236fae8a%22/%3E%3Cpath d=%22M843,152 q7,-5 13,0%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%22.45%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%22840%22 cy=%22166%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%22861%22 cy=%22162%22 r=%223.5%22 fill=%22%23e8553c%22 stroke=%22%236e7a63%22 stroke-width=%221.5%22/%3E%3Cg transform=%22translate(160,151)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3Cg transform=%22translate(380,155)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3Cg transform=%22translate(520,170)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3Cg transform=%22translate(700,188)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3Cg transform=%22translate(880,181)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3Cg transform=%22translate(930,176)%22%3E%3Ccircle cx=%220%22 cy=%22-5%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%22-5%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3Ccircle cx=%225%22 cy=%222%22 r=%225%22 fill=%22%23b9e08a%22 stroke=%22%236e7a63%22 stroke-width=%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-repeat:repeat-x;background-position:center bottom}
+.land .field{background:#8cc46a;color:var(--ink);padding:10px 24px 44px;font-size:14px}
+.land .inner{max-width:1000px;margin:0 auto}
+.land .top{display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap;padding-top:14px}
+.land .top img{width:84px;height:84px;border-radius:50%;background:var(--cream);padding:6px}
+.land b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:18px;color:var(--deep);margin-bottom:6px}
+.land .cols{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:28px;flex:1}
+.land .cols a,.land .cols span{display:block;text-decoration:none;line-height:1.7}
+.land .cols a:hover{text-decoration:underline}
+.land .legal{margin:24px 0 0;padding-top:16px;border-top:2px dotted rgba(38,54,31,.35);font-size:12px;line-height:1.6}
+@media(max-width:820px){
+ body{font-size:16px}.wrap{padding:0 14px}
+ .sheet{padding:26px 20px 30px;border-radius:24px}
+ .meta,.toc{grid-template-columns:1fr 1fr}.facts,.type{grid-template-columns:1fr}
+ .cols2,.shots,.pcs{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr}.row div:first-child{padding-bottom:4px}
+ .sw{grid-template-columns:repeat(4,1fr)}
+ .num{width:42px;height:42px;font-size:17px}
+ .land .cols{grid-template-columns:1fr 1fr}.land .cols>div:last-child{grid-column:1/-1}
+ table,thead,tbody,tr,th,td{display:block}thead{display:none}
+ td:first-child{border-bottom:0;padding-bottom:0}
+ td{padding:4px 0}tr{border-bottom:1px solid var(--sand);padding:10px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+ <div class="kicker">Student microsite &middot; Fall 2026 &middot; Interaction Foundations</div>
+ <h1>Travel Frog</h1>
+ <div class="jp">Designer summary &middot; &#26053;&#12363;&#12360;&#12427;</div>
+ <div class="hero-row">
+  <a class="btn" href="https://carinabasora.github.io/iffall2026/microsite/final/index.html">View the site &rarr;</a>
+ </div>
+ <div class="meta">
+  <div><b>Role</b><span>Designer and developer<br>Carina Basora</span></div>
+  <div><b>Creative director</b><span>Emily Ou</span></div>
+  <div><b>Timeline</b><span>Oct 27 to Dec 2, 2026</span></div>
+  <div><b>Tools</b><span>VS Code, Safari, GitHub Pages, Google Fonts, Claude</span></div>
+ </div>
+</div></header>
+
+<main class="wrap">
+
+<section class="sheet short" id="short">
+ <h2>In short</h2>
+ <p>I had never heard of Travel Frog before this project, so I started by reading the Wikipedia article to understand why a game about waiting could carry a whole website.</p>
+ <p>I explored two directions in mockups, a banner version and a blue-sky landscape version, then built the sky version into five pages that you explore by hovering, tapping and flipping.</p>
+ <p>Everything is HTML and CSS, including a playable clover game, and four rounds of direction from my creative director turned a set of repetitive pages into a small world.</p>
+ <div class="label">Contents</div>
+ <ul class="toc">
+  <li><a href="#topic"><small>01</small>The topic</a></li>
+  <li><a href="#brief"><small>02</small>The brief</a></li>
+  <li><a href="#process"><small>03</small>Process</a></li>
+  <li><a href="#feedback"><small>04</small>Feedback</a></li>
+  <li><a href="#design"><small>05</small>Design system</a></li>
+  <li><a href="#challenges"><small>06</small>Challenges</a></li>
+  <li><a href="#ai"><small>07</small>Use of AI</a></li>
+  <li><a href="#reflection"><small>08</small>Reflection</a></li>
+ </ul>
+</section>
+
+<section class="sheet" id="topic">
+ <h2><span class="num">01</span>The topic</h2>
+ <p class="lead">Travel Frog (Tabikaeru) was completely new to me. Before I could design anything I had to learn what the game is and what is worth telling.</p>
+ <p>I read the Wikipedia article section by section and noted what stood out. Three details shaped everything that followed.</p>
+ <div class="facts">
+  <div class="fact"><b>You never control it</b>You only prepare. The frog travels for a few hours up to four days, and you wait.</div>
+  <div class="fact"><b>Clover is the currency</b>It comes from the garden, the frog&rsquo;s travels, purchases and flyers, and it buys food and equipment.</div>
+  <div class="fact"><b>It went viral</b>In January 2018 it was the top free game on China&rsquo;s App Store for over two weeks, with no Chinese translation.</div>
+ </div>
+</section>
+
+<section class="sheet" id="brief">
+ <h2><span class="num">02</span>The brief</h2>
+ <p class="lead">Emily&rsquo;s brief asked for a responsive microsite introducing Travel Frog, a 2017 game by Hit-Point, to students, young adults and people who like cozy games and illustration.</p>
+ <div class="cols2" style="margin-top:18px">
+  <div class="card"><h3>Tone and look</h3><p>Warm, nostalgic, peaceful and playful, built on the game&rsquo;s own illustrations and earthy colours, like a travel journal with postcards, stamps, clovers and souvenirs.</p></div>
+  <div class="card"><h3>Content</h3><p>The game, how it is played, its development, and its popularity in China, across Home, Life with the Frog, Postcards, Behind the Game and A Frog Goes Viral.</p></div>
+  <div class="card"><h3>Interaction</h3><p>Simple, consistent navigation that works on desktop and mobile, with subtle animation such as flipping postcards. Images and text are credited.</p></div>
+ </div>
+</section>
+
+<section class="sheet" id="process">
+ <h2><span class="num">03</span>Process</h2>
+ <p class="lead">The dates follow the course schedule. Each stage ended with notes from Emily that set the next one.</p>
+ <div class="tl" style="margin-top:22px">
+  <div class="step"><span class="date">Oct 27 &ndash; 30</span><h3>Brief and first meeting</h3><p>Emily&rsquo;s creative brief (Oct 27) and our initial meeting set the direction: a warm, nostalgic travel journal with postcards, stamps and clovers. I researched the topic by reading the article.</p></div>
+  <div class="step"><span class="date">Nov 4</span><h3>Two mockup sets</h3><p>Direction A was a banner layout. Direction B was a blue-sky landscape. Each had mobile and desktop views.</p></div>
+  <div class="step"><span class="date">Nov 11</span><h3>Initial build</h3><p>All content structured in HTML and styled in CSS for five pages, with flip cards and hotspots on the home page.</p></div>
+  <div class="step"><span class="date">Nov 18</span><h3>Fully-realized build</h3><p>Each page became its own world: a garden and shop, a scrapbook of postcards, letters from a mailbox and an editorial page. I rebuilt the game without JavaScript.</p></div>
+  <div class="step"><span class="date">Dec 2</span><h3>Final site</h3><p>Team credits in the footer, one frog logo, mobile and link checks, and postcards that look like real postcards with a stamp, postmark and handwriting.</p></div>
+ </div>
+</section>
+
+<section class="sheet" id="feedback">
+ <h2><span class="num">04</span>Feedback</h2>
+ <p class="lead">Emily gave me direction in four meetings. After each one I turned her comments into specific changes, then checked the result against what she asked for.</p>
+
+ <div class="fb" style="margin-top:22px"><header><b>1. Mockup review</b><span>Nov 6</span></header>
+  <div class="row"><div class="colh">Emily said</div><div class="colh">How I incorporated it</div></div>
+  <div class="row"><div>Add a clearer introduction to Travel Frog and more information from Wikipedia</div><div>The home page now opens by explaining what the game is, and each page carries more of the article.</div></div>
+  <div class="row"><div>Explore less rounded typefaces; explain the colour palette</div><div>I moved to Young Serif for headings with Work Sans for text, and the Design system section below explains each colour.</div></div>
+  <div class="row"><div>Combine elements of both versions</div><div>I continued with the blue-sky direction, bringing in ideas from the other.</div></div>
+  <div class="row"><div>Try flipping postcards or cards; add copyright information at the bottom</div><div>Flip cards appear on four pages, and the footer carries the copyright and credits.</div></div>
+ </div>
+
+ <div class="fb"><header><b>2. Initial build review</b><span>Nov 13</span></header>
+  <div class="row"><div class="colh">Emily said</div><div class="colh">How I incorporated it</div></div>
+  <div class="row"><div>The pages feel repetitive</div><div>Gave every page its own layout and world: a playable garden, a scrapbook, mailbox letters and an editorial page.</div></div>
+  <div class="row"><div>Needs more game personality</div><div>Added flip-over postcards, letter cards, the frog and its home, and clover as a repeated motif.</div></div>
+  <div class="row"><div>More clickable discovery</div><div>Hover and tap hotspots, flip cards on four pages, and a small playable &ldquo;Your turn&rdquo; board.</div></div>
+  <div class="row"><div>Fix the mobile layout</div><div>Cards, boards, navigation and footer now stack and resize on phones.</div></div>
+  <div class="row"><div>Make Behind the Game and Goes Viral distinct</div><div>Letters from a mailbox for Behind the Game and a calmer magazine layout for Goes Viral.</div></div>
+ </div>
+
+ <div class="fb"><header><b>3. Full build review</b><span>Nov 20</span></header>
+  <div class="row"><div class="colh">Emily said</div><div class="colh">How I incorporated it</div></div>
+  <div class="row"><div>Keep improving layout variety and add more playful, game-inspired details</div><div>Each page got its own environment and details such as the garden, scrapbook, mailbox letters and a clover motif.</div></div>
+  <div class="row"><div>Prioritize mobile responsiveness, spacing and navigation</div><div>Rebuilt the stacking, spacing and footer for phones and checked narrow widths.</div></div>
+  <div class="row"><div>Make sure links, images and flipping cards all work</div><div>Fixed the Safari flip-card bug and checked every link and image.</div></div>
+  <div class="row"><div>If time allows, try one more interaction, but polish first</div><div>After polishing, I added the clover game to the Life with the Frog page.</div></div>
+ </div>
+
+ <div class="fb"><header><b>4. Final check</b><span>Before Dec 2</span></header>
+  <div class="row"><div class="colh">Emily said</div><div class="colh">How I incorporated it</div></div>
+  <div class="row"><div>Add our names and roles, plus &ldquo;Fall 2026 Interaction Foundations&rdquo;, to the footer</div><div>A new &ldquo;The team&rdquo; column: Carina Basora (Designer), Emily Ou (Creative Director) and the course.</div></div>
+  <div class="row"><div>Double-check mobile, and make sure every link and interaction works</div><div>Tested all five pages at 320, 375, 768 and 1440 px, followed every link and opened every popup and flip card, and fixed what I found.</div></div>
+  <div class="row"><div>Two frog logos feel repetitive and confusing; put them at the bottom</div><div>One logo, with the page links, credits and copyright grouped together on the grass at the bottom.</div></div>
+ </div>
+
+ <div class="callout"><b class="t">How I put it together</b><p>Four rules came out of her feedback: one idea per page, discover by touch, a world and not a document, and it has to work everywhere.</p></div>
+</section>
+
+<section class="sheet" id="design">
+ <h2><span class="num">05</span>Design system</h2>
+ <p class="lead">I wanted the site to feel like the game: calm, soft and a little odd. The colours are the game&rsquo;s sky, greens and clover, with one orange accent that means &ldquo;touch here&rdquo;.</p>
+ <div class="label">Colour</div>
+ <div class="sw">
+  <div><i style="background:#6a9fe0"></i>Sky<br>#6a9fe0</div>
+  <div><i style="background:#f1eee0"></i>Cream<br>#f1eee0</div>
+  <div><i style="background:#b7d15b"></i>Frog<br>#b7d15b</div>
+  <div><i style="background:#6f996b"></i>Leaf<br>#6f996b</div>
+  <div><i style="background:#3f5a3a"></i>Deep<br>#3f5a3a</div>
+  <div><i style="background:#f08a3c"></i>Clover orange<br>#f08a3c</div>
+  <div><i style="background:#f0d34a"></i>Sun<br>#f0d34a</div>
+ </div>
+ <div class="label">Typography</div>
+ <div class="type">
+  <div class="card"><div class="big" style="font-family:'Young Serif',serif">Aa</div><h3>Young Serif</h3><p>Headings: friendly, a little storybook.</p></div>
+  <div class="card"><div class="big" style="font-family:'Work Sans',sans-serif">Aa</div><h3>Work Sans</h3><p>Body text and labels: clean and easy to read.</p></div>
+  <div class="card"><div class="big hand">Aa</div><h3>Zeyada</h3><p>Only on the postcard backs, so the frog&rsquo;s writing feels personal.</p></div>
+ </div>
+ <div class="label">Design rules</div>
+ <ol class="rules">
+  <li>Discover by touch. Information waits behind a hover, tap or flip.</li>
+  <li>Every page gets its own environment: day sky, sunset, night, and a footer of trees and grass.</li>
+  <li>Use orange only where something can be touched.</li>
+  <li>Every interaction works on a phone and with a keyboard.</li>
+  <li>HTML and CSS only: no scripts.</li>
+ </ol>
+</section>
+
+<section class="sheet" id="challenges">
+ <h2><span class="num">06</span>Challenges and successes</h2>
+ <div class="cols2">
+  <div class="ch card"><h3>Challenges</h3><ul>
+   <li><b>A game with no JavaScript.</b> I rebuilt the clover garden, shop and trip with checkboxes, CSS counters and <code>:has()</code>.</li>
+   <li><b>What CSS cannot do.</b> The shop shows clover prices, but CSS cannot compare them to your count, so the prices are for show and nothing is saved when you refresh.</li>
+   <li><b>Mirrored text in Safari.</b> The front of a flip card showed through backwards. We hid each face at the exact halfway point of the turn.</li>
+   <li><b>Files out of sync.</b> My server had new CSS with older pages, which broke the footer. I now upload all the files together.</li>
+   <li><b>Explaining what I wanted.</b> It was hard to put a visual idea into words, so I combined looking things up, reading my own code and asking AI.</li>
+  </ul></div>
+  <div class="ch card"><h3>Successes</h3><ul>
+   <li><b>A playable game in CSS.</b> Nine clovers that grow back, a shop, a bag and a 15-second trip.</li>
+   <li><b>The postcards.</b> They flip in 3D to a back with a stamp, a postmark and handwriting.</li>
+   <li><b>Five worlds, one site.</b> Different skies and layouts that still feel like one place.</li>
+   <li><b>It works everywhere.</b> No sideways scrolling from 320 to 1440 px, and every link, popup and flip works.</li>
+   <li><b>Feedback that stuck.</b> Each round made the site clearly better.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="sheet" id="ai">
+ <h2><span class="num">07</span>Use of AI</h2>
+ <p class="lead">I used Claude throughout the project, for large changes across the whole site and for finding problems in my code. I chose the direction for the site and asked Claude how to implement it, and I tested everything on my own screen.</p>
+ <div class="quote">I found it very helpful when applying large changes over the full site, and for identifying issues with my code. When I used it on something unfamiliar, I asked what I should edit instead of having it rewrite everything for me.</div>
+ <div class="label">What it looked like</div>
+ <table>
+  <thead><tr><th>Where</th><th>What Claude did</th><th>What I did</th></tr></thead>
+  <tbody>
+   <tr><td>Direction</td><td>Suggested ways to build what I described and drafted the pages from my requests.</td><td>Chose the direction, including the sky landscape, supplied references, rejected ideas I did not like and picked between options.</td></tr>
+   <tr><td>Interactions</td><td>Proposed ways to build hotspots, flip cards and the game in CSS only.</td><td>Set the scope (no JavaScript), played the game and asked for the regrow timer and repeat picks.</td></tr>
+   <tr><td>Fixing</td><td>Found the cause of bugs and tested pages in a browser at several widths.</td><td>Tested in Safari and narrow windows, and caught the mirrored text, tiny postcard text and the broken footer.</td></tr>
+   <tr><td>Small edits</td><td>Told me which line to change.</td><td>Made those edits myself, such as the clover timers, spacing and the postcard divider line.</td></tr>
+   <tr><td>Images</td><td>Edited my postmark PNG to say &ldquo;TRAVEL FROG&rdquo;.</td><td>Prepared the clover and postmark files and made the image copies. No image on the site is AI-generated.</td></tr>
+  </tbody>
+ </table>
+ <div class="label">What I learned about working with it</div>
+ <ul class="plain">
+  <li><b>Notes in my code helped.</b> I structured my HTML and CSS with notes for each section, which made small edits much easier.</li>
+  <li><b>I combined sources.</b> I looked things up, read my own code and asked AI, often together, to work something out.</li>
+  <li><b>It was wrong sometimes.</b> Two of its flip-card fixes failed in Safari, and the code it sent broke when I copied it. I found these by looking at the real page and sending back screenshots.</li>
+ </ul>
+</section>
+
+<section class="sheet" id="reflection">
+ <h2><span class="num">08</span>Reflection</h2>
+ <p class="lead">I probably would not have come across Travel Frog on my own, and I really enjoyed learning about it.</p>
+ <div class="quote">I thought it was very cute, and it pushed me outside of my typical design style to try something more playful, colorful and fun. I also found it a lot harder than I expected to get my animations to work the way I intended.</div>
+ <p>The postcards are what I am proudest of. They pull together most of what I learned: a 3D flip, a stamp and postmark, and handwriting that makes the frog&rsquo;s messages feel personal. The clover game showed me that CSS can hold state, not just style.</p>
+ <p>Working with AI taught me that the hard part is describing what I want. I got better results when I asked what to edit and tested each change myself.</p>
+ <div class="label">What I would tell a classmate</div>
+ <ul class="plain">
+  <li><b>Pick a topic you can learn to love.</b> You do not need to know it already.</li>
+  <li><b>Budget extra time for animation.</b> Getting it to behave in every browser took longer than the layout.</li>
+  <li><b>Test in more than one browser and window size</b> as you go, not at the end.</li>
+ </ul>
+ <div class="label">If I kept going</div>
+ <ul class="plain">
+  <li>Compress the images so the pages load faster.</li>
+  <li>Test on real phones, as well as narrow browser windows.</li>
+  <li>Make the shop spend clover, which would need a small amount of JavaScript.</li>
+ </ul>
+</section>
+
+</main>
+
+<footer class="land">
+ <div class="bush"></div>
+ <div class="field"><div class="inner">
+  <div class="top">
+   
+   <div class="cols">
+    <div><b>Explore</b><a href="https://carinabasora.github.io/iffall2026/microsite/final/index.html">View the site</a><a href="#top">Back to the top</a></div>
+    <div><b>Learn more</b><a href="https://en.wikipedia.org/wiki/Travel_Frog">Wikipedia: Travel Frog</a><span>Hit-Point Co., Ltd</span></div>
+    <div><b>The team</b><span>Carina Basora &ndash; Designer</span><span>Emily Ou &ndash; Creative Director</span><span>Fall 2026 &middot; Interaction Foundations</span></div>
+   </div>
+  </div>
+  <p class="legal">&copy; Travel Frog name, characters and artwork &copy; Hit-Point Co., Ltd. Used here for non-commercial educational purposes. Text adapted from the Wikipedia article <a href="https://en.wikipedia.org/wiki/Travel_Frog">&ldquo;Travel Frog&rdquo;</a> (CC BY-SA 4.0). This is a student project and is not affiliated with Hit-Point.</p>
+ </div></div>
+</footer>
+</body>
+</html>
