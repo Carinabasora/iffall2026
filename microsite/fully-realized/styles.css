@@ -697,35 +697,35 @@ body.p-behind { background:
 
 /* a picked clover can't be clicked again; it fades, then grows back */
 .cl .h:checked + .lbl { pointer-events: none; }
-.cl .h:checked + .lbl img { animation: regrow 4s linear forwards; }   /* TIMER 1: grow-back time */
+.cl .h:checked + .lbl img { animation: regrow 6s linear forwards; }   /* TIMER 1: grow-back time */
 .cl .h:checked { counter-increment: got; }
-.cl:has(.h1:checked) .l2 { animation: ready 0s 4s forwards; }   /* TIMER 2 */
+.cl:has(.h1:checked) .l2 { animation: ready 0s 6s forwards; }   /* TIMER 2 */
 .cl:has(.h2:checked) .l1 { display: none; }
-.cl:has(.h2:checked) .l3 { animation: ready 0s 4s forwards; }
+.cl:has(.h2:checked) .l3 { animation: ready 0s 6s forwards; }
 .cl:has(.h3:checked) .l2 { display: none; }
-.cl:has(.h3:checked) .l4 { animation: ready 0s 4s forwards; }
+.cl:has(.h3:checked) .l4 { animation: ready 0s 6s forwards; }
 .cl:has(.h4:checked) .l3 { display: none; }
-.cl:has(.h4:checked) .l5 { animation: ready 0s 4s forwards; }
+.cl:has(.h4:checked) .l5 { animation: ready 0s 6s forwards; }
 .cl:has(.h5:checked) .l4 { display: none; }
-.cl:has(.h5:checked) .l6 { animation: ready 0s 4s forwards; }
+.cl:has(.h5:checked) .l6 { animation: ready 0s 6s forwards; }
 .cl:has(.h6:checked) .l5 { display: none; }
-.cl:has(.h6:checked) .l7 { animation: ready 0s 4s forwards; }
+.cl:has(.h6:checked) .l7 { animation: ready 0s 6s forwards; }
 .cl:has(.h7:checked) .l6 { display: none; }
-.cl:has(.h7:checked) .l8 { animation: ready 0s 4s forwards; }
+.cl:has(.h7:checked) .l8 { animation: ready 0s 6s forwards; }
 .cl:has(.h8:checked) .l7 { display: none; }
-.cl:has(.h8:checked) .l9 { animation: ready 0s 4s forwards; }
+.cl:has(.h8:checked) .l9 { animation: ready 0s 6s forwards; }
 .cl:has(.h9:checked) .l8 { display: none; }
-.cl:has(.h9:checked) .l10 { animation: ready 0s 4s forwards; }
+.cl:has(.h9:checked) .l10 { animation: ready 0s 6s forwards; }
 .cl:has(.h10:checked) .l9 { display: none; }
-.cl:has(.h10:checked) .l11 { animation: ready 0s 4s forwards; }
+.cl:has(.h10:checked) .l11 { animation: ready 0s 6s forwards; }
 .cl:has(.h11:checked) .l10 { display: none; }
-.cl:has(.h11:checked) .l12 { animation: ready 0s 4s forwards; }
+.cl:has(.h11:checked) .l12 { animation: ready 0s 6s forwards; }
 .cl:has(.h12:checked) .l11 { display: none; }
-.cl:has(.h12:checked) .l13 { animation: ready 0s 4s forwards; }
+.cl:has(.h12:checked) .l13 { animation: ready 0s 6s forwards; }
 .cl:has(.h13:checked) .l12 { display: none; }
-.cl:has(.h13:checked) .l14 { animation: ready 0s 4s forwards; }
+.cl:has(.h13:checked) .l14 { animation: ready 0s 6s forwards; }
 .cl:has(.h14:checked) .l13 { display: none; }
-.cl:has(.h14:checked) .l15 { animation: ready 0s 4s forwards; }
+.cl:has(.h14:checked) .l15 { animation: ready 0s 6s forwards; }
 .cl:has(.h15:checked) .l14 { display: none; }
 @keyframes regrow { 0% { opacity: .12; transform: scale(.5); } 100% { opacity: 1; transform: scale(1); } }
 @keyframes ready { to { visibility: visible; } }
