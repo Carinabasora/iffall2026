@@ -1,0 +1,198 @@
+/* =========================================================
+   Multi-Panel Page — HTML Tracing Exercise
+   Layout measured from the starter background image.
+   Backgrounds/colors are grouped at the BOTTOM of this file
+   so you can comment them out while tracing.
+   ========================================================= */
+
+/* ---------- Base ---------- */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: 'Archivo Narrow', sans-serif;
+}
+
+img {
+	display: block;
+}
+
+/* Shared class: 960px centered content column */
+.container {
+	width: 960px;
+	margin: 0 auto;
+}
+
+/* Shared class: every panel gets the same top spacing */
+.panel {
+	padding-top: 40px;
+}
+
+/* Shared class: the centered titles in panels 2–4 */
+.section-title {
+	margin: 0 0 29px;
+	font-size: 44px;
+	font-weight: 700;
+	line-height: 56px;
+	text-align: center;
+}
+
+
+/* ---------- PANEL 1: Intro ---------- */
+#intro {
+	height: 480px;
+	padding-top: 167px;
+	text-align: center;
+}
+
+#intro h1 {
+	margin: 0;
+	font-size: 80px;
+	font-weight: 700;
+	line-height: 80px;
+}
+
+#intro .subheading {
+	margin: 13px 0 0;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 40px;
+}
+
+
+/* ---------- PANEL 2: Text + feature photo ---------- */
+#feature {
+	padding-bottom: 60px;
+}
+
+.feature-grid {
+	display: grid;
+	grid-template-columns: 520px 400px;
+	column-gap: 40px;
+	align-items: start;
+}
+
+.feature-text p {
+	margin: 0 0 9px;
+	font-size: 18px;
+	line-height: 25px;
+}
+
+.feature-photo {
+	width: 400px;
+	height: 300px;
+	object-fit: cover;
+}
+
+
+/* ---------- PANEL 3: Six photos ---------- */
+#gallery {
+	height: 686px;
+}
+
+.photo-grid {
+	display: grid;
+	grid-template-columns: 480px 480px;
+	row-gap: 24px;
+}
+
+.photo-item {
+	height: 150px;
+}
+
+.photo-item img {
+	float: left;
+	width: 200px;
+	height: 150px;
+	margin-right: 12px;
+	object-fit: cover;
+}
+
+.photo-item h3 {
+	margin: 2px 0 8px;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 28px;
+}
+
+.photo-item p {
+	margin: 0;
+	font-size: 18px;
+	line-height: 25px;
+}
+
+
+/* ---------- PANEL 4: Centered text ---------- */
+#closing {
+	height: 406px;
+}
+
+.closing-text {
+	width: 700px;
+	margin: 0 auto;
+	font-size: 26px;
+	line-height: 36px;
+	text-align: center;
+}
+
+
+/* ---------- PANEL 5: Footer ---------- */
+#footer {
+	padding-top: 40px;
+	padding-bottom: 40px;
+}
+
+#footer p {
+	margin: 0;
+	font-size: 20px;
+	line-height: 24px;
+}
+
+
+/* =========================================================
+   COLORS & BACKGROUNDS — add these LAST.
+   Comment this whole block out while you trace so the
+   starter background image shows through.
+   ========================================================= */
+
+/* Palette
+   ice blue   #e6f3fb   light panels
+   sky blue   #a9d3ee   accent panel
+   steel blue #3d7cab   titles
+   navy       #1c3550   text + footer   */
+
+#intro {
+	background:
+		linear-gradient(rgba(28, 53, 80, 0.45), rgba(28, 53, 80, 0.45)),
+		#6f93b3 url(../images/winter7.avif) center / cover no-repeat;
+	color: #ffffff;
+	text-shadow: 0 2px 8px rgba(28, 53, 80, 0.5);
+}
+
+#feature {
+	background-color: #e6f3fb;
+	color: #1c3550;
+}
+
+#gallery {
+	background-color: #ffffff;
+	color: #1c3550;
+}
+
+#feature .section-title,
+#gallery .section-title,
+.photo-item h3 {
+	color: #3d7cab;
+}
+
+#closing {
+	background-color: #a9d3ee;
+	color: #1c3550;
+}
+
+#footer {
+	background-color: #1c3550;
+	color: #e6f3fb;
+}
