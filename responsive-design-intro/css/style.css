@@ -1,0 +1,36 @@
+/* Responsive Design Intro — my stylesheet */
+
+/* Base font size, larger at 640px and up */
+html {
+  font-size: 12pt;
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: 16pt;
+  }
+}
+
+/* Centered content column: 90% wide, never wider than 40rem */
+body {
+  margin-left: auto;
+  margin-right: auto;
+  width: 90%;
+  max-width: 40rem;
+}
+
+/* Images never overflow their container */
+img {
+  max-width: 100%;
+}
+
+/* Two columns side by side at 640px and up */
+@media (min-width: 640px) {
+  .two-columns-example {
+    display: flex;
+  }
+
+  .two-columns-example > * {
+    width: 50%;
+  }
+}

@@ -1,0 +1,82 @@
+/* Responsive Design Techniques — my stylesheet */
+
+/* ---------- 1. Body width management ----------
+   90% of the viewport, but never wider than 800px.
+   Auto left/right margins keep it centered. */
+body {
+	width: 90%;
+	max-width: 800px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+/* ---------- 2. Background color ----------
+   Light blue at 640px and wider. */
+@media (min-width: 640px) {
+	html,
+	body {
+		background-color: #eaf6ff;
+	}
+}
+
+
+/* ---------- 3. Headline size ----------
+   1.5rem below 500px, 2.5rem above 640px. */
+@media (max-width: 499px) {
+	h1 {
+		font-size: 1.5rem;
+	}
+}
+
+@media (min-width: 641px) {
+	h1 {
+		font-size: 2.5rem;
+	}
+}
+
+
+/* ---------- 4. Fixed-size grid items ---------- */
+#fixed-size-grid-items ul {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	padding-left: 0;
+}
+
+#fixed-size-grid-items aside {
+	width: 170px;
+	margin: 10px;
+	font-size: 0.8rem;
+}
+
+
+/* ---------- 5. Stretchable grid items ----------
+   1 across by default, 2 across above 480px, 4 across above 640px. */
+#stretchable-grid-items ul {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	padding-left: 0;
+	margin: 1rem -10px;
+}
+
+#stretchable-grid-items li {
+	width: 100%;
+}
+
+#stretchable-grid-items aside {
+	margin: 10px;
+}
+
+@media (min-width: 481px) {
+	#stretchable-grid-items li {
+		width: 50%;
+	}
+}
+
+@media (min-width: 641px) {
+	#stretchable-grid-items li {
+		width: 25%;
+	}
+}

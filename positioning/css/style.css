@@ -1,0 +1,58 @@
+/* Positioning exercise — my stylesheet */
+
+/* ---------- position: static ----------
+   left has no effect, because static elements aren't positioned. */
+.static-example .positioned-element {
+  background-color: green;
+  left: 100px;
+}
+
+
+/* ---------- position: relative ----------
+   Offset from its normal spot; leaves a "hole" behind.
+   z-index: -1 sends it behind the text it was covering. */
+.relative-example .positioned-element {
+  background-color: lightblue;
+  position: relative;
+  left: 100px;
+  top: 50px;
+  z-index: -1;
+}
+
+
+/* ---------- position: absolute ----------
+   The section is the positioning parent, so the red box
+   sits in the section's top-right corner. */
+.absolute-example {
+  position: relative;
+}
+
+.absolute-example .positioned-element {
+  background-color: red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+
+/* ---------- position: fixed ----------
+   Attached to the browser window: a full-width "nav bar".
+   z-index: 9999 keeps it in front of everything else. */
+.fixed-example .positioned-element {
+  background-color: purple;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+
+/* ---------- position: sticky ----------
+   Scrolls normally, then sticks 50px from the top
+   until its section scrolls away. */
+.sticky-example .positioned-element {
+  background-color: orange;
+  position: sticky;
+  top: 50px;
+}

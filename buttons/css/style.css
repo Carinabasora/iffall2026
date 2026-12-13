@@ -1,0 +1,252 @@
+/* =========================================================
+   Button Styling — 5 brand buttons
+   ========================================================= */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background-color: #f4f4f4;
+	font-family: "Montserrat", Arial, sans-serif;
+}
+
+main {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+	width: 90%;
+	max-width: 62rem;
+	margin: 0 auto;
+	padding: 2rem 0 4rem;
+}
+
+/* Two squares across on wider screens */
+@media (min-width: 640px) {
+	main {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+h1 {
+	grid-column: 1 / -1;
+	margin-bottom: 1rem;
+	font-weight: 500;
+}
+
+/* Each button gets its own "stage" so its brand colors can show */
+.button_container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	aspect-ratio: 1 / 1;
+	padding: 20px;
+	border: 2px solid #dddddd;
+	text-align: center;
+}
+
+/* Shared button basics */
+.btn {
+	display: inline-block;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+
+/* ---------- 1. COCA-COLA ----------
+   Red pill, white script, fizzy bubble glow */
+.coke-container {
+	background-color: #ffffff;
+}
+
+.coke {
+	padding: 14px 44px 20px;
+	border: 3px solid #ffffff;
+	border-radius: 999px;
+	background: linear-gradient(to bottom, #f40009 0%, #c5000a 100%);
+	box-shadow: 0 0 0 3px #f40009, 0 6px 14px rgba(244, 0, 9, 0.35);
+	color: #ffffff;
+	font-family: "Pacifico", cursive;
+	font-size: 28px;
+	text-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+	transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.coke:hover {
+	box-shadow:
+		0 0 0 3px #f40009,
+		0 0 18px 6px rgba(244, 0, 9, 0.45),
+		0 0 40px 14px rgba(255, 255, 255, 0.9);
+	transform: translateY(-3px);
+}
+
+.coke:active {
+	box-shadow: 0 0 0 3px #a00006, 0 2px 4px rgba(0, 0, 0, 0.3);
+	transform: translateY(1px);
+}
+
+
+/* ---------- 2. NERF ----------
+   Foam-orange block, thick outline, hard shadow that squishes */
+.nerf-container {
+	background-color: #0b5fb4;
+	background-image: radial-gradient(rgba(255, 255, 255, 0.15) 2px, transparent 2px);
+	background-size: 18px 18px;
+}
+
+.nerf {
+	padding: 12px 36px;
+	border: 5px solid #1a1a1a;
+	border-radius: 14px;
+	background-color: #ff7a00;
+	box-shadow: 8px 8px 0 #1a1a1a;
+	color: #ffffff;
+	font-family: "Bangers", Impact, sans-serif;
+	font-size: 48px;
+	letter-spacing: 0.06em;
+	text-shadow: 3px 3px 0 #1a1a1a;
+	transform: rotate(-3deg);
+	transition: transform 0.15s, box-shadow 0.15s, background-color 0.15s;
+}
+
+.nerf:hover {
+	background-color: #ffd200;
+	color: #1a1a1a;
+	text-shadow: 3px 3px 0 #ff7a00;
+	transform: rotate(-3deg) scale(1.08);
+}
+
+/* Press: the shadow collapses and the button squashes like foam */
+.nerf:active {
+	box-shadow: 2px 2px 0 #1a1a1a;
+	transform: rotate(-3deg) translate(6px, 6px) scale(1.05, 0.92);
+}
+
+
+/* ---------- 3. TESLA ----------
+   Dark, minimal, thin uppercase; white fill slides in on hover */
+.tesla-container {
+	background-color: #171a20;
+}
+
+.tesla {
+	position: relative;
+	overflow: hidden;
+	z-index: 0;
+	padding: 14px 60px;
+	border: 1px solid rgba(255, 255, 255, 0.8);
+	border-radius: 4px;
+	color: #ffffff;
+	font-family: "Montserrat", Arial, sans-serif;
+	font-size: 18px;
+	font-weight: 500;
+	letter-spacing: 0.45em;
+	text-transform: uppercase;
+	transition: color 0.4s;
+}
+
+/* The white fill lives in a pseudo-element and slides in */
+.tesla::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: -1;
+	width: 100%;
+	height: 100%;
+	background-color: #ffffff;
+	transform: scaleX(0);
+	transform-origin: left center;
+	transition: transform 0.4s ease;
+}
+
+.tesla:hover {
+	color: #171a20;
+}
+
+.tesla:hover::before {
+	transform: scaleX(1);
+}
+
+.tesla:active {
+	letter-spacing: 0.55em;
+}
+
+
+/* ---------- 4. CARTOON NETWORK ----------
+   Black & white checkerboard, chunky tilted type, wobble animation */
+.cn-container {
+	background-color: #ffffff;
+}
+
+.cn {
+	padding: 18px 38px;
+	border: 4px solid #000000;
+	background: repeating-conic-gradient(#000000 0% 25%, #ffffff 0% 50%) 0 0 / 40px 40px;
+	box-shadow: 6px 6px 0 #000000;
+	transition: box-shadow 0.15s;
+}
+
+/* The label sits on a solid "sticker" so it reads over the checkers */
+.cn span {
+	display: inline-block;
+	padding: 6px 14px;
+	border: 3px solid #000000;
+	background-color: #ffffff;
+	color: #000000;
+	font-family: "Lilita One", Impact, sans-serif;
+	font-size: 26px;
+	line-height: 1.1;
+	text-transform: uppercase;
+	transform: rotate(-4deg);
+	transition: background-color 0.2s, color 0.2s;
+}
+
+@keyframes wobble {
+	from { transform: rotate(-4deg) scale(1.05); }
+	to   { transform: rotate(4deg) scale(1.1); }
+}
+
+.cn:hover span {
+	background-color: #000000;
+	color: #ffffff;
+	animation: wobble 0.25s ease-in-out infinite alternate;
+}
+
+.cn:active {
+	box-shadow: 1px 1px 0 #000000;
+	transform: translate(5px, 5px);
+}
+
+
+/* ---------- 5. MISSOURI BOTANICAL GARDEN ----------
+   Leaf shape, soft green gradient, elegant serif */
+.garden-container {
+	background: linear-gradient(to bottom, #f3f7ec 0%, #dfeacf 100%);
+}
+
+.garden {
+	padding: 16px 44px;
+	border-radius: 40px 4px 40px 4px;   /* leaf shape */
+	background: linear-gradient(135deg, #8bbf4a 0%, #4f8a2b 60%, #2f5f1f 100%);
+	box-shadow: 0 6px 16px rgba(47, 95, 31, 0.3);
+	color: #fffdf4;
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: 22px;
+	font-style: italic;
+	font-weight: 600;
+	transition: border-radius 0.5s, box-shadow 0.5s, transform 0.5s;
+}
+
+/* Hover: the leaf "opens" into the opposite shape and lifts */
+.garden:hover {
+	border-radius: 4px 40px 4px 40px;
+	box-shadow: 0 10px 24px rgba(47, 95, 31, 0.4);
+	transform: translateY(-4px);
+}
+
+.garden:active {
+	box-shadow: 0 2px 6px rgba(47, 95, 31, 0.4);
+	transform: translateY(0) scale(0.97);
+}
